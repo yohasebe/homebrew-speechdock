@@ -1,6 +1,6 @@
 cask "speechdock" do
-  version "0.1.43"
-  sha256 "4756544f85c9a2d03bead8c6f37fcd7a3281cbe99f7a972c9c04cac8c6655255"
+  version "0.2.0"
+  sha256 "76714a068261ae4ff25658f827b202c5ba90106239d93fd41b2d35ff57ee241f"
 
   url "https://github.com/yohasebe/speechdock/releases/download/v#{version}/SpeechDock-#{version}.dmg"
   name "SpeechDock"
